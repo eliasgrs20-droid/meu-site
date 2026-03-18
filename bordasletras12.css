@@ -1,0 +1,14 @@
+.texto-preto-borda {
+    font-size: 50px;
+    /* tamanho do texto */
+    font-weight: bold;
+    /* negrito */
+    color: rgb(50, 2, 76);
+    /* cor principal do texto */
+    -webkit-text-stroke: 2px white;
+    /* borda branca ao redor */
+    text-align: center;
+    /* centralizado */
+    display: block;
+    /* garante alinhamento */
+}

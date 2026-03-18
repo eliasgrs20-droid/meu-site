@@ -1,0 +1,11 @@
+.coracao-flutuante {
+    position: fixed;
+    /* Fica na tela, independente do scroll */
+    font-size: 30px;
+    /* tamanho do coração */
+    pointer-events: none;
+    /* não bloqueia cliques */
+    z-index: 9999;
+    /* fica acima de tudo */
+    user-select: none;
+}
